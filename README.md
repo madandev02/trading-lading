@@ -1,12 +1,23 @@
-# React + Vite
+Trading Landing
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive landing page for trading applications, built with React, Vite, and Tailwind CSS. This project showcases modern web design and interactive components ideal for fintech or trading platforms.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Responsive Design: Optimized for mobile, tablet, and desktop screens.
 
-## Expanding the ESLint configuration
+Modern UI: Built with Tailwind CSS for clean, fast, and customizable styling.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Interactive Components: Includes buttons, forms, and sections for showcasing trading features.
+
+Easy Setup: Ready to run with Vite and React with minimal configuration.
+
+🛠️ Technologies Used
+
+React – Frontend library for building UI components.
+
+Vite – Fast development build tool.
+
+Tailwind CSS – Utility-first CSS framework.
+
+JavaScript / JSX – Core language for interactivity.
