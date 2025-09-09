@@ -9,6 +9,7 @@ import Pricing from "./components/Pricing.jsx";
 import CTA from "./components/CTA.jsx";
 import Footer from "./components/Footer.jsx";
 import { ThemeContext } from "./context/ThemeContext.jsx";
+import SupportChat from "./components/SupportChat.jsx";
 
 export default function App() {
   const { darkMode } = useContext(ThemeContext);
@@ -24,6 +25,7 @@ export default function App() {
       <Pricing darkMode={darkMode} />
       <CTA darkMode={darkMode} />
       <Footer darkMode={darkMode} />
+      <SupportChat darkMode={darkMode} />
     </div>
   );
 }
